@@ -23,8 +23,6 @@ System.out.println(map.size());
 System.out.println(map.remove(1));
 System.out.print(map.size());
 
-
 }
 
-    
 }
